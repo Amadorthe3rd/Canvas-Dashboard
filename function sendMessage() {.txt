@@ -1,0 +1,18 @@
+function sendMessage() {
+  const input = document.getElementById("user-input");
+  const chatWindow = document.getElementById("chat-window");
+
+  const userMessage = input.value;
+  if (!userMessage) return;
+
+  const userBubble = document.createElement("div");
+  userBubble.textContent = "You: " + userMessage;
+  chatWindow.appendChild(userBubble);
+
+  // Simulated AI response
+  const aiBubble = document.createElement("div");
+  aiBubble.textContent = "AI: Let me help you with that...";
+  chatWindow.appendChild(aiBubble);
+
+  input.value = "";
+}
